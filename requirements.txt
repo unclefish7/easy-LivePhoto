@@ -1,0 +1,10 @@
+# 实况图片制作工具依赖
+# Python 标准库已包含 tkinter，无需额外安装
+
+# 可选：如果需要更好的文件对话框（跨平台）
+# tkinterdnd2==0.3.0
+
+# 注意：需要系统中安装 ffmpeg
+# Windows: 下载 ffmpeg 并添加到 PATH
+# Linux: sudo apt-get install ffmpeg
+# macOS: brew install ffmpeg
